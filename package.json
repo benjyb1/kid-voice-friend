@@ -1,0 +1,12 @@
+{
+  "name": "kid-voice-friend",
+  "version": "1.0.0",
+  "private": true,
+  "description": "A tiny supervised voice companion for one child",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "engines": {
+    "node": ">=18"
+  }
+}
